@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Movie Page</title>
+    <link rel="stylesheet" href="antooo.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <img src="anto logo.png" alt="Logo">
+        </div>
+        <nav class="menu">
+            <a href="#" data-section="home">Home</a>
+            <a href="#" data-section="movies">Movies</a>
+            <a href="#" data-section="plans">Plans</a>
+            <a href="#" data-section="contact">Contact</a>
+        </nav>
+    </header>
+
+<!-- BACKGROUND VIDEO -->
+<video autoplay muted loop id="bg-video">
+    <source src="videoplayback.mp4" type="video/mp4">
+</video>
+
+
+    <!-- SECTIONS -->
+
+    <section id="home" class="content-section active">
+        <h1>Welcome to Premium Movies</h1>
+        <p>Stream the latest movies & series in HD / 4K anytime, anywhere.</p>
+    </section>
+
+    <section id="movies" class="content-section">
+        <h1>Movies List</h1>
+        <div class="movies-container">
+            <button class="movie-btn" data-movie="Movie 1" data-video="movie1.mp4">Movie 1</button>
+            <button class="movie-btn" data-movie="Movie 2" data-video="movie2.mp4">Movie 2</button>
+            <button class="movie-btn" data-movie="Movie 3" data-video="movie3.mp4">Movie 3</button>
+        </div>
+
+        <div class="movie-display" id="movieDisplay">
+            <h2 id="movieName"></h2>
+            <button id="playBtn">Play</button>
+        </div>
+
+        <div class="video-container" id="videoContainer">
+            <video id="moviePlayer" width="100%" controls>
+                <source id="movieSource" src="" type="video/mp4">
+                Your browser does not support HTML5 video.
+            </video>
+        </div>
+    </section>
+
+    <section id="plans" class="content-section">
+        <h1>Premium Plans</h1>
+        <div class="cards-container">
+            <div class="plan-card">
+                <h3>Mobile</h3>
+                <p class="price">₹149 / Month</p>
+            </div>
+            <div class="plan-card popular">
+                <h3>HD Plan</h3>
+                <p class="price">₹349 / Month</p>
+            </div>
+            <div class="plan-card">
+                <h3>Premium</h3>
+                <p class="price">₹699 / Month</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="content-section">
+        <h1>Contact Us</h1>
+        <p>Email: contact@movies.com</p>
+        <p>Phone: +91 1234567890</p>
+    </section>
+
+    <script src="antooo.js"></script>
+</body>
+</html>

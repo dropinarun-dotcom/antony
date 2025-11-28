@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #000;
+    color: white;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: black;
+    padding: 15px 30px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.menu a {
+    color: gold;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid gold;
+    padding: 5px 12px;
+    border-radius: 5px;
+}
+
+.menu a:hover {
+    background: gold;
+    color: black;
+}
+
+/* Sections */
+.content-section {
+    padding: 120px 20px;
+    text-align: center;
+    display: none;
+}
+
+.content-section.active {
+    display: block;
+}
+
+/* Movies Section */
+.movies-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+
+.movie-btn {
+    padding: 12px 20px;
+    background: gold;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.movie-btn:hover {
+    background: #e6b800;
+}
+
+.movie-display {
+    margin-top: 30px;
+    display: none;
+}
+
+#playBtn {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background: gold;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Video Container */
+.video-container {
+    margin-top: 20px;
+    display: none;
+}
+
+video {
+    border-radius: 10px;
+}
